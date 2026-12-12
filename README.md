@@ -2,9 +2,9 @@
 
 Talk to a trip planner. It asks one thing back, then hands you a day-by-day plan with real places, drive times and a total — and refuses to state a number it cannot point at a source for.
 
-Built as a second demo for the Sarvam take-home, next to [occasion-stylist](https://github.com/occasion-stylist-demo/occasion-stylist). Sarvam does the hearing, the thinking and the speaking; the dataset and the checker do the numbers.
+Live at https://safar-trip-agent.onrender.com. Built as a second demo for the Sarvam take-home, next to [occasion-stylist](https://github.com/occasion-stylist-demo/occasion-stylist). Sarvam does the hearing, the thinking and the speaking; the dataset and the checker do the numbers.
 
-![The page after two turns: the question, then a plan with its checks and refusals](docs/screenshot.png)
+![The page after two turns on the live deployment: the question, then a plan with its checks and refusals](docs/screenshot.png)
 
 ## Status of this build
 
