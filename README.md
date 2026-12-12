@@ -59,6 +59,10 @@ The model is good at reading a sentence and bad at arithmetic, and it will inven
 - The dataset: three hill destinations, their places, stays and food costs. It is a December 2026 snapshot, not live inventory. Rows marked "estimate" are hand-set.
 - Nothing is booked, charged or reserved.
 
+## How it is built
+
+[ARCHITECTURE.md](ARCHITECTURE.md) has the full picture: the four layers, what the model is allowed to do, and what is verified versus estimated.
+
 ## Layout
 
 ```
