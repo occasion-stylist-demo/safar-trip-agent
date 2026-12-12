@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: safar-trip-agent
+    runtime: node
+    plan: free
+    buildCommand: "npm install --no-audit --no-fund"
+    startCommand: "npm start"
+    envVars:
+      - key: SARVAM_API_KEY
+        sync: false
+      - key: NODE_VERSION
+        value: "22"

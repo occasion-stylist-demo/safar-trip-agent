@@ -1,0 +1,14 @@
+{
+  "name": "safar-trip-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Voice-first trip planner demo for the Sarvam take-home: you talk, the agent asks back, the server checks every number.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/test-model-path.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

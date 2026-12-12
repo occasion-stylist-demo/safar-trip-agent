@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Safar — a voice trip planner</title>
+    <meta name="description" content="Talk to a trip planner that asks back, then checks every price, drive time and opening hour against a curated dataset." />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <span class="mark">safar</span>
+        <span class="tag">a voice trip planner for the hills around Bengaluru</span>
+      </div>
+      <span id="mode-badge" class="badge badge--loading">checking mode…</span>
+    </header>
+
+    <div id="mode-banner" class="banner" hidden></div>
+
+    <main>
+      <section id="chat" class="chat" aria-live="polite"></section>
+
+      <div id="chips" class="chips" hidden></div>
+
+      <section id="plan" class="plan" hidden></section>
+
+      <form id="composer" class="composer">
+        <input id="text" type="text" placeholder="Four days in Coorg end of December, 30k for two, no long drives" autocomplete="off" />
+        <button id="send" type="submit" class="btn btn--send" aria-label="Send">Send</button>
+        <button id="mic" type="button" class="btn btn--mic" aria-label="Talk">
+          <span class="mic-dot"></span><span id="mic-label">Talk</span>
+        </button>
+      </form>
+      <p id="composer-note" class="note-line"></p>
+    </main>
+
+    <footer class="foot">
+      <p>
+        Prices and drive times come from a curated December 2026 snapshot in <code>lib/data/places.js</code>, not from a live
+        booking system. The cab line is computed from an operator's published terms and is quote-pending.
+      </p>
+      <p>
+        <a href="https://github.com/occasion-stylist-demo/safar-trip-agent" id="repo-link">Repo</a> ·
+        <a href="https://github.com/occasion-stylist-demo/safar-trip-agent/blob/main/ARCHITECTURE.md" id="arch-link">How it is built</a>
+      </p>
+    </footer>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
